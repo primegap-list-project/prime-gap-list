@@ -33,7 +33,7 @@ def mark(number):
     print(f"\tmerit: {merit:.3f}")
 
     assert merit > 30, "Doesn't feel like first occurrence"
-    assert 2 ** 64 < start < 2 ** 67, "Current search range"
+    assert 2 ** 64 < start < 2 ** 69, "Current search range"
 
     # Would love to do deterministic test
     test(start)
