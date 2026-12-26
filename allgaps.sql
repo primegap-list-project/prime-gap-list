@@ -136561,6 +136561,7 @@ INSERT INTO credits VALUES('DonKnuth','Donald Ervin Knuth','','Donald Ervin Knut
 INSERT INTO credits VALUES('Erickson','Eddie Erickson','','Eddie Erickson');
 INSERT INTO credits VALUES('Euclid','Euclid','','Euclid');
 INSERT INTO credits VALUES('Fougeron','Jim Fougeron','','Jim Fougeron');
+INSERT INTO credits VALUES('FreemanS','Freeman Slaughter','University of South Florida','Freeman Slaughter');
 INSERT INTO credits VALUES('GABandAR','F. J. Gruenberger, G. Armerding, and C. L. Baker (1959, 1961), and independently, Kenneth I. Appel and J. Barkley Rosser (1961)','','Gruenberger et.al, Appel and Rosser');
 INSERT INTO credits VALUES('Gapcoin','The Gapcoin network','A Bitcoin derivative, employs a hashing algorithm which searches for prime gaps of high merit. Jonnie Frey, developer.','The Gapcoin network');
 INSERT INTO credits VALUES('Glaisher','J. W. L. Glaisher','','J. W. L. Glaisher');
